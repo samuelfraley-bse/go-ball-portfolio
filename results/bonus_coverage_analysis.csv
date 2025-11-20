@@ -1,0 +1,3 @@
+man_zone,completion_rate,count,avg_separation,avg_closing_speed
+MAN_COVERAGE,0.397,536,1.403,0.31
+ZONE_COVERAGE,0.458,795,2.23,1.204
